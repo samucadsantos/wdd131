@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Meta -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Samuel dos Santos">
+    <meta name="description" content="Brazil: key facts about the country and the current weather, including wind chill.">
+
+    <!-- Page title -->
+    <title>Brazil | Samuel dos Santos</title>
+
+    <!-- Google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;600&display=swap">
+
+    <!-- Local style -->
+    <link rel="stylesheet" href="styles/place.css">
+
+    <!-- Local scripts -->
+    <script defer src="scripts/place.js"></script>
+    <script defer src="scripts/getdates.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header id="main-header">
+        <h1>Brazil</h1>
+    </header>
+
+    <!-- Main -->
+    <main>
+        <div class="hero">
+            <picture>
+                <source srcset="images/place-small.webp" media="(max-width: 768px)" width="596" height="740">
+                <img src="images/place-large.webp" alt="Aerial view of Copacabana beach and the mountains of Rio de Janeiro, Brazil" width="640" height="360">
+            </picture>
+        </div>
+
+        <section class="data">
+            <header>
+                <h2>Data</h2>
+            </header>
+
+            <ul class="data-list">
+                <li><strong>Area:</strong> 8,510,418 sq km</li>
+                <li><strong>Population:</strong> 203,080,756</li>
+                <li><strong>Capital:</strong> Brasília</li>
+                <li><strong>Language:</strong> Portuguese</li>
+                <li><strong>Currency:</strong> Brazilian Real (BRL)</li>
+                <li><strong>Time Zone:</strong> UTC−3 (Brasília)</li>
+                <li><strong>Calling Code:</strong> +55</li>
+                <li><strong>Internet TLD:</strong> .br</li>
+            </ul>
+        </section>
+        <section class="weather">
+            <header>
+                <h2>Weather</h2>
+            </header>
+
+            <img class="weather-icon" src="images/weather.svg" alt="Partly cloudy" width="80" height="80">
+
+            <ul class="data-list">
+                <li><strong>Temperature:</strong> <span><span id="temp">10</span> °C</span></li>
+                <li><strong>Conditions:</strong> <span id="condition">Partly Cloudy</span></li>
+                <li><strong>Wind:</strong> <span><span id="wind">5</span> km/h</span></li>
+                <li><strong>Wind Chill:</strong> <span id="windchill">9.8 °C</span></li>
+            </ul>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="content">
+            &copy;<span id="currentyear"></span> &#128435; Samuel dos Santos &#128435; Brazil
+            <p>Last Modification: <span id="lastmodified"></span></p>
+        </div>
+    </footer>
+</body>
+</html>

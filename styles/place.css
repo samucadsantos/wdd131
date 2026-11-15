@@ -1,0 +1,145 @@
+:root {
+    --color-primary: #17803f;
+    --color-accent: #f0ed56;
+    --color-secondary: #0b4ca1;
+    --color-surface: #fff;
+    --color-on-dark: #fff;
+    --color-text: #1a1a1a;
+    --color-shadow: #ccc;
+    --font-body: "Roboto", sans-serif;
+    --space: 1.4rem;
+}
+
+*, html {
+    margin: 0;
+    padding: 0;
+}
+
+li {
+    list-style: none;
+}
+
+body {
+    font-size: 16px;
+    font-family: var(--font-body);
+    color: var(--color-text);
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+    line-height: 1.4;
+    height: 100vh;
+}
+
+/* Main header */
+#main-header {
+    text-align: center;
+    background-color: var(--color-primary);
+    padding: var(--space);
+    color: var(--color-on-dark);
+    border-bottom: 6px solid var(--color-accent);
+}
+
+#main-header h1 {
+    text-transform: uppercase;
+}
+
+/* Hero section */
+picture img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* Sections */
+section {
+    text-align: center;
+    padding: var(--space);
+    background: var(--color-surface);
+}
+
+/* Data section */
+.data {
+    box-shadow: var(--color-shadow) 5px 5px 5px;
+}
+
+.data-list {
+    display: grid;
+    gap: .5rem;
+    margin-top: 1.5rem
+}
+
+.data-list li {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: .6rem;
+    text-align: left;
+}
+
+.data-list strong {
+    text-align: right;
+    font-weight: 600;
+}
+
+/* Weather icon (mobile) */
+.weather-icon {
+    margin-top: 1rem;
+}
+
+
+/* Footer */
+footer {
+    padding: var(--space);
+    background: var(--color-secondary);
+    color: var(--color-on-dark);
+    text-align: center;
+    font-size: .876em;
+}
+
+/* Responsive */
+@media (min-width: 769px) {
+    main {
+        position: relative;
+    }
+
+    .hero img {
+        display: block;
+    }
+
+    .data,
+    .weather {
+        position: absolute;
+        width: 260px;
+        padding: 0 1rem 1rem;
+        background: rgb(255 255 255 / .85);
+        box-shadow: 0 0 10px #555;
+        font-size: .85rem;
+    }
+
+    .data {
+        top: 2rem;    
+        left: 2rem;
+    }
+
+    .weather {
+        bottom: 2rem; 
+        right: 2rem; 
+    }
+
+    section h2 {
+        margin: 1rem 2rem 0 -1.5rem; 
+        padding: .6rem 1rem;
+        background: var(--color-primary);
+        color: var(--color-on-dark);
+        text-align: left;
+    }
+
+    .weather-icon { 
+        display: none; 
+    }
+    
+    .weather h2::after { 
+        content: " ⛅";
+    }
+}
