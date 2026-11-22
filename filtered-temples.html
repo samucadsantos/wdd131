@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Meta tags -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore a responsive gallery showcasing a curated album of sacred temples, complete with interactive navigation and filter views.">
+    <meta name="author" content="Samuel dos Santos">
+
+    <!-- Document title -->
+    <title>Filtered list of temples</title>
+
+    <!-- Google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <!-- Internal Styles -->
+    <link rel="stylesheet" href="styles/filtered-temples.css">
+    <link rel="stylesheet" href="styles/filtered-temples-large.css">
+    <script defer src="scripts/filtered-temples.js"></script>
+    <script defer src="scripts/getdates.js"></script>
+</head>
+<body>
+    <header>
+        <div class="content">
+            <p>Temple Album</p>
+
+            <nav>
+                <ul>
+                    <li><a href="#" data-filter="home" class="active">Home</a></li>
+                    <li><a href="#" data-filter="old">Old</a></li>
+                    <li><a href="#" data-filter="new">New</a></li>
+                    <li><a href="#" data-filter="large">Large</a></li>
+                    <li><a href="#" data-filter="small">Small</a></li>
+                </ul>
+            </nav>
+
+            <p id="toggle-nav">
+                <span id="open">&#9776;</span>
+                <span id="close">&times;</span>
+            </p>
+        </div>
+    </header>
+    <main>
+        <h1 id="gallery-title">Home</h1>
+
+        <div class="temples-list"></div>
+    </main>
+    <footer>
+        <div class="content">
+            &copy; <span id="currentyear"></span> &#128435; Samuel dos Santos &#128435; Brazil
+            <p>Last Modification: <span id="lastmodified"></span></p>
+        </div>
+    </footer>
+</body>
+</html>
