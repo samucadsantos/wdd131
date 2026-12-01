@@ -1,0 +1,190 @@
+.page-header {
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    background-color: var(--tertiary-color);
+}
+
+.page-header .brand {
+    font-family: var(--theme-font-family);
+    font-size: 1.3rem;
+    text-transform: uppercase;
+    font-weight: 700;
+    line-height: 1.2;
+    max-width: 200px;
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 1.5rem 1rem;
+}
+
+main > h1 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+section {
+    margin-bottom: 1.5rem;
+    padding: 1.25rem;
+    border-left: 6px solid var(--details-color);
+    border-radius: 8px;
+    background-color: #fff;
+}
+
+section h2 {
+    margin-bottom: 0.75rem;
+}
+
+section p + p,
+section p + ul {
+    margin-top: 0.75rem;
+}
+
+section ul {
+    padding-left: 1.25rem;
+}
+
+/* Site name */
+.site-name {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 0.75rem;
+    font-family: var(--theme-font-family);
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.site-name small {
+    font-family: var(--font-family);
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+/* Scenarios */
+.scenarios dt {
+    font-weight: 700;
+    margin-top: 0.75rem;
+}
+
+.scenarios dt:first-child {
+    margin-top: 0;
+}
+
+.scenarios dd {
+    margin-left: 1rem;
+}
+
+/* Color schema */
+.swatches,
+.fonts {
+    list-style: none;
+    padding-left: 0;
+    display: grid;
+    gap: 0.75rem;
+}
+
+section .swatches,
+section .fonts {
+    padding-left: 0;
+}
+
+.swatches li {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.swatch {
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    border-radius: 8px;
+    border: 2px solid var(--primary-color);
+}
+
+/* Typography */
+.fonts li {
+    padding: 1rem;
+    border-radius: 8px;
+    background-color: var(--white-color);
+}
+
+.font-sample {
+    font-size: 2rem;
+    line-height: 1.2;
+}
+
+.fredoka {
+    font-family: var(--theme-font-family);
+    font-weight: 600;
+}
+
+.nunito {
+    font-family: var(--font-family);
+}
+
+/* Wireframes */
+.wireframes {
+    display: grid;
+    gap: 1.5rem;
+    align-items: end;
+}
+
+.wireframes figure {
+    text-align: center;
+}
+
+.wireframes figure:first-child svg {
+    max-width: 220px;
+}
+
+.wireframes figcaption {
+    margin-top: 0.5rem;
+    font-weight: 700;
+}
+
+.wf-frame {
+    fill: var(--white-color);
+    stroke: var(--primary-color);
+    stroke-width: 2;
+}
+
+.wf-box {
+    fill: var(--secondary-color);
+    stroke: var(--primary-color);
+    stroke-width: 1;
+}
+
+.wf-accent {
+    fill: var(--details-color);
+    stroke: var(--primary-color);
+    stroke-width: 1;
+}
+
+.wireframes text {
+    font-family: var(--font-family);
+    font-size: 11px;
+    fill: var(--primary-color);
+}
+
+.page-footer {
+    padding: 1rem;
+    text-align: center;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+}
+
+@media (min-width: 700px) {
+    .wireframes {
+        grid-template-columns: 1fr 2fr;
+    }
+
+    .fonts {
+        grid-template-columns: 1fr 1fr;
+    }
+}
