@@ -188,3 +188,9 @@ section .fonts {
         grid-template-columns: 1fr 1fr;
     }
 }
+
+.swatch-primary { background-color: var(--primary-color); }
+.swatch-secondary { background-color: var(--secondary-color); }
+.swatch-tertiary { background-color: var(--tertiary-color); }
+.swatch-details { background-color: var(--details-color); }
+.swatch-white { background-color: var(--white-color); }
