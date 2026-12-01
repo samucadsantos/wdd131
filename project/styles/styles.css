@@ -148,28 +148,10 @@ section .fonts {
     font-weight: 700;
 }
 
-.wf-frame {
-    fill: var(--white-color);
-    stroke: var(--primary-color);
-    stroke-width: 2;
-}
-
-.wf-box {
-    fill: var(--secondary-color);
-    stroke: var(--primary-color);
-    stroke-width: 1;
-}
-
-.wf-accent {
-    fill: var(--details-color);
-    stroke: var(--primary-color);
-    stroke-width: 1;
-}
 
 .wireframes text {
     font-family: var(--font-family);
     font-size: 11px;
-    fill: var(--primary-color);
 }
 
 .page-footer {
