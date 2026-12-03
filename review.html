@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Samuel dos Santos">
+    <meta name="description" content="Confirmation that your product review was received, with the number of reviews you have completed.">
+
+    <title>Review Received | Samuel dos Santos</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap">
+
+    <link rel="stylesheet" href="styles/form.css">
+
+    <script defer src="scripts/review.js"></script>
+    <script defer src="scripts/getdates.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Product Review</h1>
+    </header>
+
+    <main>
+        <section class="confirmation">
+            <h2>Thank you for your review!</h2>
+            <p>Your review has been received.</p>
+            <p class="counter">Reviews completed: <span id="review-count">0</span></p>
+            <a class="button" href="form.html">Write another review</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy;<span id="currentyear"></span> &#128435; Samuel dos Santos &#128435; Brazil</p>
+        <p>Last Modification: <span id="lastmodified"></span></p>
+    </footer>
+</body>
+</html>
